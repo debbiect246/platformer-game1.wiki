@@ -12,7 +12,7 @@ The video below is about how to design a good platformer game.
 
 and also of course the platformer game video series which have helped so much in building the game [Karaams video series in java] (https://youtu.be/6_N8QZ47toY)
 
-
+Finally pushing code to a github repository [click here for a video on how to do that](https://youtu.be/gO20QGT6aW8)
 
 
 
